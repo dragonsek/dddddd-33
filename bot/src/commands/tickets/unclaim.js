@@ -1,0 +1,1 @@
+const { EmbedBuilder } = require('discord.js'); module.exports = { name: 'unclaim', execute(m) { if (m.channel.name.startsWith('ticket-')) m.channel.send({ embeds: [new EmbedBuilder().setColor('Red').setDescription(`🔓 Unclaimed. Available for other staff.`)] }); }};
